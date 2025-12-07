@@ -1,0 +1,97 @@
+:root {
+  --bg-color: #020617;
+  --card-bg: rgba(15, 23, 42, 0.9);
+
+  --card-border: rgba(148, 163, 184, 0.4);
+
+  --accent: #f59e0b;
+
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+
+  --border-radius: 15px;
+  font-size: 1.4em;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.crypto__inner {
+  border: 1px solid var(--card-border);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3em;
+  border-radius: var(--border-radius);
+  background-color: var(--card-bg);
+}
+
+
+.crypto__title {
+  color: var(--accent);
+}
+
+.currency__img {
+  width: 25px;
+  height: 25px;
+}
+
+.crypto__table {
+  width: 100%;
+  border-collapse: collapse; /* или separate + border-spacing, если хочешь "плавающие" строки */
+}
+
+.crypto__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.crypto__row:first-child {
+  margin-top: 10px;
+}
+
+.crypto__table tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.currency__info {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+}
+
+.refresh-btn {
+  padding: 10px 15px;
+  width: 80%;
+  background-color: var(--card-bg);
+  color: var(--text-main);
+  border-radius: var(--border-radius);
+  align-self: center;
+  border: 1px solid var(--card-border);
+}
+
+.refresh-btn:hover {
+  cursor: pointer;
+  background-color: var(--accent);
+}
+
+.currency__up {
+  color: green;
+}
+
+.currency__down {
+  color: red;
+}

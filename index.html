@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <link href="css/reset.css" rel="stylesheet"/>
+    <link href="css/style.css" rel="stylesheet"/>
+    <script defer src="index.js"></script>
+    <title>Document</title>
+</head>
+<body>
+<main class="crypto">
+    <div class="container">
+        <div class="crypto__inner">
+            <h1 class="crypto__title">Currency API</h1>
+            <table class="crypto__table">
+                <thead>
+                <tr class="crypto__row">
+                    <th class="table__title">Coin</th>
+                    <th class="table__price">Price</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr class="crypto__row">
+                    <td class="currency__info"><img alt="btc-logo" class="currency__img"
+                            src="./img/btc-logo.svg"/>
+                        <span class="currency__title">BTC</span>
+                    </td>
+                    <td class="currency__price" id="btcPrice">
+                    </td>
+                </tr>
+                <tr class="crypto__row">
+                    <td class="currency__info"><img alt="eth-logo" class="currency__img"
+                            src="./img/eth-logo.svg"/>
+                        <span class="currency__title">ETH</span>
+                    </td>
+                    <td class="currency__price" id="ethPrice">
+                    </td>
+                </tr>
+                <tr class="crypto__row">
+                    <td class="currency__info"><img alt="ton-logo" class="currency__img"
+                            src="./img/ton-logo.svg"/>
+                        <span class="currency__title">TON</span>
+                    </td>
+                    <td class="currency__price" id="tonPrice">
+                    </td>
+                </tr>
+                <tr class="crypto__row">
+                    <td class="currency__info"><img alt="sol-logo" class="currency__img"
+                            src="./img/solana-logo.svg"/>
+                        <span class="currency__title">SOL</span>
+                    </td>
+                    <td class="currency__price" id="solPrice"></td>
+                </tr>
+                <tr class="crypto__row">
+                    <td class="currency__info"><img alt="bnb-logo" class="currency__img"
+                            src="./img/bng-logo.svg"/>
+                        <span class="currency__title">BNB</span>
+                    </td>
+                    <td class="currency__price" id="bnbPrice"></td>
+                </tr>
+                </tbody>
+            </table>
+            <button class="refresh-btn" type="button">Refresh</button>
+        </div>
+    </div>
+</main>
+</body>
+</html>
