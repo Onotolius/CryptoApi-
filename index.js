@@ -16,7 +16,7 @@ async function fetchPrices() {
     return data;
   }
   catch (e) {
-    console.log(e.message);
+    alert('We can\'t fetch the data ...');
     return [];
   }
 }
@@ -49,7 +49,6 @@ function updateCoinsPrice(data) {
 
 async function getPrices() {
   let data = await fetchPrices();
-  console.log(data);
   if (data.length === 0 || !Array.isArray(data)) {
     return;
   }
