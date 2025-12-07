@@ -9,6 +9,7 @@ const coins = [
 ];
 let previousPrices = {};
 
+// Fetch  Data
 async function fetchPrices() {
   try {
     let response = await fetch(API_KEY);
@@ -21,6 +22,7 @@ async function fetchPrices() {
   }
 }
 
+// Update Coin
 function updateCoin(coin, data) {
   const ticker = data.find((item) => item.symbol === coin.apiId);
   if (!ticker) return;
@@ -43,10 +45,12 @@ function updateCoin(coin, data) {
   previousPrices[ticker.symbol] = price;
 }
 
+// Update all coins
 function updateCoinsPrice(data) {
   coins.forEach((coin) => updateCoin(coin, data));
 }
 
+// Main function
 async function getPrices() {
   let data = await fetchPrices();
   if (data.length === 0 || !Array.isArray(data)) {
@@ -55,5 +59,6 @@ async function getPrices() {
   updateCoinsPrice(data);
 }
 
+// Events
 document.addEventListener('DOMContentLoaded', getPrices);
 refreshBtn.addEventListener('click', getPrices);
